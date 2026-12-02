@@ -1,0 +1,9 @@
+{
+  "appId": "com.ludopartner.app",
+  "appName": "Ludo Partner",
+  "webDir": "public",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
